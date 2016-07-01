@@ -19,6 +19,7 @@ To make a table return JSON like this:
 ```
 {
   "status": "success",
+  "type": "table",
   "pagenumber": 1,
   "pagecount": 5,
   "nextpagejson": {
