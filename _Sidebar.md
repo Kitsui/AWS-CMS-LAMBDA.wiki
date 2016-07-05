@@ -1,4 +1,4 @@
-### **[Creation and Deletion](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Creation-and-Deletion-of-the-AWS-CMS)**  
+### **[Creation and Deletion](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Creation-and-Deletion)**  
 ### **[Lambda Functions]()**  
  [controller]()  
 ### **[Website]()**  
