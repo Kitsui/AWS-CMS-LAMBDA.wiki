@@ -6,4 +6,4 @@
 ### **[Website](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Website)**  
  [HTML](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/HTML)  
  [CSS](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/CSS)  
- [Javascript]()  
+ [Javascript](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Javascript)  
