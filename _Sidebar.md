@@ -1,4 +1,4 @@
-## AWS CMS
-### **[Creation and Deletion](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Creation-and-Deletion-of-the-AWS-CMS)**  
+# AWS CMS
+## **[Creation and Deletion](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Creation-and-Deletion-of-the-AWS-CMS)**  
  [setup.py](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/setup.py)  
- [remove.py]()
+ [remove.py](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/remove.py)
