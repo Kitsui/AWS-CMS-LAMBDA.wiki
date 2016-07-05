@@ -1,1 +1,1 @@
-## Setting Up
+## Setup
