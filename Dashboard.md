@@ -19,17 +19,17 @@ To make a table return JSON like this:
 ```
 {
   "status": "success",
-  "pagetitle":"All Posts",
+  "page_title":"All Posts",
   "type": "table",
-  "pagenumber": 1,
-  "pagecount": 5,
-  "nextpagejson": {
+  "page_number": 1,
+  "page_count": 5,
+  "next_page_json": {
     "method": "getAllBlogs",
-    "firstid": 6
+    "first_id": 6
   },
-  "previouspagejson": {
+  "previous_page_json": {
     "method": "getAllBlogs",
-    "firstid": 0
+    "first_id": 0
   },
   "cols": [
     "ID",
