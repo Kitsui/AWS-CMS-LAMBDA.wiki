@@ -19,6 +19,7 @@ To make a table return JSON like this:
 ```
 {
   "status": "success",
+  "pagetitle":"All Posts",
   "type": "table",
   "pagenumber": 1,
   "pagecount": 5,
@@ -80,8 +81,11 @@ This will make a table with five columns named: ID, Title, Content, Posted Date 
 
 The response indicates that this is the first page in a series of five.
 
-A "Next Page" link will be generated for the user, and when it is clicked, the array given by "nextpagejson" will be posted to the API to get the next page of links. A "Previous Page" link will be provided to the user, and when it is clicked, the "previouspagejson" array will be posted to the api to generate the next page. Either of these can be omitted to hide the relevant links.
+The response tells the frontend to make the title of the page "All Posts". 
 
+/* WIP */
+A "Next Page" link will be generated for the user, and when it is clicked, the array given by "nextpagejson" will be posted to the API to get the next page of links. A "Previous Page" link will be provided to the user, and when it is clicked, the "previouspagejson" array will be posted to the api to generate the next page. Either of these can be omitted to hide the relevant links.
+/* /WIP */
 ###Thumbnails
 
 ###Free HTML
