@@ -6,8 +6,9 @@
  [User](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-User)  
  [Blog](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Blog)  
  [Page](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Page)  
- [Validator](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Validator)  
- [Response](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Response)  
+ [Security](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Security)  
+ [Error](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Error)  
+ [S3_Upload](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-S3_Upload)  
 ### **[Website](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Website)**  
  [HTML](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/HTML)  
  [CSS](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/CSS)  
