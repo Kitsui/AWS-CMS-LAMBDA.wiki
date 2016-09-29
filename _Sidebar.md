@@ -2,7 +2,7 @@
 ### **[Creation and Deletion](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Creation-and-Deletion)**  
 ### **[Dashboard](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Dashboard)**
 ### **[Lambda Function Classes](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Lambda-Functions)**  
- [Controller](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/controller)  
+ [Controller](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Controller)  
  [User](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-User)  
  [Blog](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Blog)  
  [Page](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Page)  
