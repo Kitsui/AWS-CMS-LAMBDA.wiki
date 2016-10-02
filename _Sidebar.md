@@ -7,5 +7,3 @@
  [Page](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Page)  
  [Security](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Security)  
  [Error](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Error)   
-### **Errors Reference**  
- [Errors](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Errors)  
