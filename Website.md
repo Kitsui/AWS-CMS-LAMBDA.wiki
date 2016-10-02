@@ -1,4 +1,0 @@
-**Sections:**  
-[HTML]()  
-[CSS]()  
-[Javascript]()  
