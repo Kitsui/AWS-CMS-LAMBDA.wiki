@@ -8,4 +8,4 @@
  [Security](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Security)  
  [Error](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Error)   
 ### **Errors Reference**  
- [Error](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Errors)  
+ [Errors](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Errors)  
