@@ -50,12 +50,11 @@ Logs an existing User into a session by creating and storing an active Token for
 ```
 ***
 ## logout
-Logs an existing User into a session by creating an active Token for the given User. Returns Token in the form of a Cookie which is logged into the Users machine for the duration of their session.
+Logs an existing User out of their current session by deleting their active Token in the Token table.
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*token* - The Token string associated with a User. 
+*token-table* - The CMS-specific table name for the Token table.  
 
 **Returns**  
 *Cookie* - Returns **Set-Cookie** header containing the active Token for the User.
@@ -68,59 +67,12 @@ Logs an existing User into a session by creating an active Token for the given U
 **Input JSON Sample**  
 ```json
 [
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
 ]
 ```
 
 **Output JSON Sample**  
 ```json
 [
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
 ]
 ```
 ***
