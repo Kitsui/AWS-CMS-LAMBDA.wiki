@@ -7,3 +7,5 @@
  [Page](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Page)  
  [Security](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Security)  
  [Error](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Error)   
+ [S3_Upload](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-S3_Upload)   
+
