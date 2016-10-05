@@ -5,318 +5,120 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 # Method Overview
 | **Name** | **Description** |
 |:---------|:----------------|
-| **[get_blog](#get_blog)** | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
-| **[get_all_blogs](#get_all_blogs)** | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
-| **[put_blog](#put_blog)** | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
-| **[delete_blog](#delete_blog)** | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
+| **[get_blog](#get_blog)** | Gets a data set of information for a specific Blog |
+| **[get_all_blogs](#get_all_blogs)** | Gets a data set of information for all Blogs |
+| **[put_blog](#put_blog)** | Sets (insert/update) a Blog |
+| **[delete_blog](#delete_blog)** | Deletes an existing Blog. |
 
 ***
 # Method Detail
 ## get_blog
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+Retrieves a data set of information for a specific Blog from the Blog table.
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*blog_id* - The Blog ID of the Blog you want to get information for.    
+*blog-table* - The CMS-specific table name for the Blog table.  
 
 **Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
+*Message* - Successfully retrieved Blog data.  
+*Data* - A data set of information for the specific Blog.   
   
 **Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
+**InvalidBlogID* - The Blog ID provided does not match any existing Blog.  
+*Botocore Exception* - To be completed  
 
 **Input JSON Sample**  
 ```json
 [
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
 ]
 ```
 
 **Output JSON Sample**  
 ```json
 [
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
 ]
 ```
 ***
 ## get_all_blogs
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+Retrieves a data set of information regarding the existing Blogs from the Blog table.
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*blog-table* - The CMS-specific table name for the Blog table.  
 
 **Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
+*Message* - Successfully retrieved Blog data
+*Data* - A data set of information for existing Blogs.   
   
 **Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
+*noBlogs* - There are no existing Blogs within the Blog table.
+*Botocore Exception* - To be completed 
 
 **Input JSON Sample**  
 ```json
 [
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
 ]
 ```
 
 **Output JSON Sample**  
 ```json
 [
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
 ]
 ```
 ***
 ## put_blog
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+Inserts a Blog into the Blog table. This can be either inserting a **new** Blog, or **updating** an existing Blog.
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*author* - The Authors name of the Blog.  
+*title* - The Title of the Blog.  
+*content* - The HTML content of the Blog.  
+*description* - The SEO description of the Blog.  
+*keywords* - The SEO keywords of the Blog.  
+*blog-table* - The CMS-specific table name for the Blog table.  
+*bucket* - The CMS-specific bucket name for the S3 bucket.  
 
 **Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
+*Message* - Successfully put Blog.  
+*Data* - A data set of information for the inserted Blog.  
   
 **Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
+*Botocore Exception* - To be completed   
 
 **Input JSON Sample**  
 ```json
 [
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
 ]
 ```
 
 **Output JSON Sample**  
 ```json
 [
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
 ]
 ```
 ***
 ## delete_blog
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+Deletes an existing Blog from the Blog table.
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*blog_id* - The Blog ID of the Blog you want to delete.   
+*blog-table* - The CMS-specific table name for the Blog table.  
+*bucket* - The CMS-specific bucket name for the S3 bucket.  
 
 **Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
+*Message* - Successfully deleted Blog.  
   
 **Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
+*Botocore Exception* - To be completed 
 
 **Input JSON Sample**  
 ```json
 [
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
 ]
 ```
 
 **Output JSON Sample**  
 ```json
 [
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
 ]
 ```
 ***
