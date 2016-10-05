@@ -13,8 +13,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 Requests and returns a pre-signed image uploading URL for uploading a single image to the CMS S3 Bucket.
 
 **Parameters**  
-*filename* - The name of the image you will be uploading to S3.
-*acl* - The permissions for the file once it is stored in s3.
+*filename* - The name of the image you will be uploading to S3.  
+*acl* - The permissions for the file once it is stored in s3.  
 *bucket* - The CMS-specific bucket name for the S3 bucket.
 
 **Returns**  
