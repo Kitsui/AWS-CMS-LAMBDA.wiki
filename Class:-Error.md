@@ -31,59 +31,12 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 **Input JSON Sample**  
 ```json
 [
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
 ]
 ```
 
 **Output JSON Sample**  
 ```json
 [
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
 ]
 ```
 ***
@@ -108,59 +61,12 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 **Input JSON Sample**  
 ```json
 [
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
 ]
 ```
 
 **Output JSON Sample**  
 ```json
 [
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
 ]
 ```
 ***
