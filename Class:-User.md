@@ -130,7 +130,7 @@ Retrieves a data set of information for a specific User from the User table.
 ```
 ***
 ## put_user
-Inserts a newly registered User into the User table. The password provided goes through a **pbkdf2_sha256** hashing process of **10,000** rounds.
+Inserts a User into the User table. The password provided goes through a **pbkdf2_sha256** hashing process of **10,000** rounds. This can be either inserting a **new** User, or **updating** an existing User.
 
 **Parameters**  
 *email* - The email address of the User.  
@@ -141,7 +141,7 @@ Inserts a newly registered User into the User table. The password provided goes 
 
 **Returns**  
 *Message* - Successfully put new User.  
-*Data* - A data set of information for the newly inserted User.  
+*Data* - A data set of information for the inserted User.  
   
 **Throws**  
 *Botocore Exception* - To be completed   
@@ -210,22 +210,19 @@ Retrieves a data set of information regarding the existing Roles from the Role t
 ```
 ***
 ## get_role
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+Retrieves a data set of information for a specific Role from the Role table.
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*role_name* - The role name of the Role you want to get information for.    
+*role-table* - The CMS-specific table name for the Role table.  
 
 **Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
+*Message* - Successfully retrieved Role data.  
+*Data* - A data set of information for the specific Role.   
   
 **Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
+*InvalidRoleName* - The role name provided does not match any existing Role.  
+*Botocore Exception* - To be completed 
 
 **Input JSON Sample**  
 ```json
@@ -240,22 +237,19 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 ```
 ***
 ## put_role
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+Inserts a Role into the Role table. This can be either a **new** Role, or **updating** an existing Role.
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*role_name* - The role name of the Role.  
+*permissions* - The permissions associated with the new Role.  
+*role-table* - The CMS-specific table name for the Role table.   
 
 **Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
+*Message* - Successfully put Role.  
+*Data* - A data set of information for the inserted Role.  
   
 **Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
+*Botocore Exception* - To be completed   
 
 **Input JSON Sample**  
 ```json
@@ -270,22 +264,17 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 ```
 ***
 ## delete_role
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+Deletes an existing Role from the Role table.
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*role_name* - The role name of the Role to delete.  
+*role-table* - The CMS-specific table name for the Role table. 
 
 **Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
+*Message* - Successfully deleted Role.  
   
 **Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
+*Botocore Exception* - To be completed  
 
 **Input JSON Sample**  
 ```json
