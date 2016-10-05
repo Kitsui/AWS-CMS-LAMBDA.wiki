@@ -64,7 +64,7 @@ Retrieves a data set of information regarding the existing Pages from the Page t
 ]
 ```
 ***
-## put_blog
+## put_page
 Inserts a Page into the Page table. This can be either inserting a **new** Page, or **updating** an existing Page.
 
 **Parameters**  
