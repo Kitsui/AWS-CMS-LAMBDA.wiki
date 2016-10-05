@@ -10,12 +10,14 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 ***
 # Method Detail
 ## authenticate_and_authorize
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+**Authenticates** that a User has a valid token for the Users session, and therefore has access to perform Dashboard tasks. Also **authorises** that the given User has specific Role based permissions to execute specific Dashboard actions (e.g; adding a new Blog, registering a User).
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*token* - The token for the User being evaluated.  
+*request* - The Dashboard action the User is attempting to perform.  
+*token-table* - The CMS-specific table name for the Token table.   
+*user-table* - The CMS-specific table name for the User table.   
+*role-table* - The CMS-specific table name for the Role table.    
 
 **Returns**  
 *return1* - blah blah blah  
@@ -23,66 +25,26 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 *return3* - blah blah blah  
   
 **Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
+*invalidToken* - Token provided does not exist in Token table.  
+*invalidTokenNoExpiration* - Token provided does not have expiration time set in Token table.   
+*expiredToken* - Token provided has expired in Token table.  
+*tokenHasNoUser* - Token provided is not associated with any existing User.   
+*invalidUserAssociatedWithToken* - Token provided mismatches Users in Token and User table.  
+*userHasNoRole* - The User associated with the Token provided does not have a Role assigned.  
+*invalidRoleAssociatedWithUser* - The Role assigned to the User does not match a Role within the Role table.  
+*roleHasNoPermissions* - The Role assigned to the User does not have any permissions assigned.   
+*notAuthorizedForRequest* - The Role assigned to the User does not have permission to perform the requested action.     
+
 
 **Input JSON Sample**  
 ```json
 [
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
 ]
 ```
 
 **Output JSON Sample**  
 ```json
 [
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
 ]
 ```
 ***
