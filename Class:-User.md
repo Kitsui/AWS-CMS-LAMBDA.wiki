@@ -9,11 +9,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 | **[logout](#logout)** | Logs a User out of their current session. |
 | **[get_all_users](#get_all_users)** | Gets a list of data for all Users. |
 | **[get_user](#get_user)** | Gets data about a specific User. |
-| **[put_user](#put_user)** | Inserts a new User into the CMS. |
+| **[put_user](#put_user)** | Sets (insert/update) a Blog. |
 | **[delete_user](#delete_user)** | Deletes an existing User from the CMS. |
 | **[get_all_roles](#get_all_roles)** | Gets a list of data for all Roles. |
 | **[get_role](#get_role)** | Gets data about a specific Role. |
-| **[put_role](#put_role)** | Inserts a new Role into the CMS. |
+| **[put_role](#put_role)** | Sets (insert/update) a Role. |
 | **[delete_role](#delete_role)** | Deletes an existing Role from the CMS. |
 
 ***
