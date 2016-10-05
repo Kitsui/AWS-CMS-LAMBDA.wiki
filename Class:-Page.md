@@ -5,318 +5,118 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 # Method Overview
 | **Name** | **Description** |
 |:---------|:----------------|
-| **[get_all_pages](#get_all_pages)** | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
-| **[get_page](#get_page)** | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
-| **[put_page](#put_page)** | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
-| **[delete_page](#delete_page)** | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
+| **[get_page](#get_page)** | Gets a data set of information for a specific Page |
+| **[get_all_pages](#get_all_pages)** | Gets a data set of information for all Pages |
+| **[put_page](#put_page)** | Sets (insert/update) a Page |
+| **[delete_page](#delete_page)** | Deletes an existing Page. |
 
 ***
 # Method Detail
+## get_page  
+Retrieves a data set of information for a specific Page from the Page table.
+
+**Parameters**  
+*page_name* - The Page name of the Page you want to get information for.    
+*page_table* - The CMS-specific table name for the Page table.  
+
+**Returns**   
+*Data* - A data set of information for the specific Page.   
+  
+**Throws**  
+**InvalidPageName** - The Page name provided does not match any existing Page.  
+*Botocore Exception* - To be completed  
+
+**Input JSON Sample**  
+```json
+[
+]
+```
+
+**Output JSON Sample**  
+```json
+[
+]
+```
+***
 ## get_all_pages
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+Retrieves a data set of information regarding the existing Pages from the Page table.
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*page_table* - The CMS-specific table name for the Page table.  
 
 **Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
+*Message* - Successfully retrieved Page data
+*Data* - A data set of information for existing Pages.   
   
 **Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
+*noPages* - There are no existing Pages within the Page table.
+*Botocore Exception* - To be completed 
 
 **Input JSON Sample**  
 ```json
 [
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
 ]
 ```
 
 **Output JSON Sample**  
 ```json
 [
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
 ]
 ```
 ***
-## get_page
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+## put_blog
+Inserts a Page into the Page table. This can be either inserting a **new** Page, or **updating** an existing Page.
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*page_name* - The Authors name of the Page.  
+*content* - The HTML content of the Page.  
+*description* - The SEO description of the Page.  
+*keywords* - The SEO keywords of the Page.  
+*page_table* - The CMS-specific table name for the Page table.  
+*bucket* - The CMS-specific bucket name for the S3 bucket.  
 
 **Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
+*Message* - Successfully put Page.  
+*Data* - A data set of information for the inserted Page.  
   
 **Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
+*Botocore Exception* - To be completed   
 
 **Input JSON Sample**  
 ```json
 [
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
 ]
 ```
 
 **Output JSON Sample**  
 ```json
 [
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
-]
-```
-***
-## put_page
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
-
-**Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
-
-**Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
-  
-**Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
-
-**Input JSON Sample**  
-```json
-[
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
 ]
 ```
 ***
 ## delete_page
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+Deletes an existing Page from the Page table.
 
 **Parameters**  
-*param1* - blah blah blah  
-*param2* - blah blah blah  
-*param3* - blah blah blah  
+*page_name* - The Page name of the Page you want to delete.   
+*page_table* - The CMS-specific table name for the Page table.  
+*bucket* - The CMS-specific bucket name for the S3 bucket.  
 
 **Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
+*Message* - Successfully deleted Page.  
   
 **Throws**  
-*throw1* - blah blah blah  
-*throw2* - blah blah blah  
-*throw3* - blah blah blah  
+*Botocore Exception* - To be completed 
 
 **Input JSON Sample**  
 ```json
 [
-  {
-    "_id": "57f05487c696f85149c19d59",
-    "index": 0,
-    "guid": "903e41e6-b25b-4c5e-9b46-16896bd353c7",
-    "isActive": true,
-    "balance": "$2,637.63",
-    "picture": "http://placehold.it/32x32",
-    "age": 36,
-    "eyeColor": "green",
-    "name": "Meyers Rosario",
-    "gender": "male",
-    "company": "KENEGY",
-    "email": "meyersrosario@kenegy.com",
-    "phone": "+1 (946) 434-2432",
-    "address": "710 Havens Place, Sidman, New York, 4142",
-    "about": "aute exercitation non enim non sunt duis non irure minim est dolor anim tempor non sint quis amet eu qui nostrud nulla sint sunt cillum",
-    "registered": "2015-04-04T01:42:14 -13:00",
-    "latitude": -65.637769,
-    "longitude": 131.338209,
-    "tags": [
-      "commodo",
-      "eu",
-      "nisi",
-      "ut",
-      "aliquip",
-      "amet",
-      "cupidatat"
-    ]
-  }
 ]
 ```
 
 **Output JSON Sample**  
 ```json
 [
-  {
-    "friends": [
-      {
-        "id": 0,
-        "name": "Maddox Sparks"
-      },
-      {
-        "id": 1,
-        "name": "Tracy Pugh"
-      },
-      {
-        "id": 2,
-        "name": "Whitehead Price"
-      }
-    ],
-    "greeting": "Hello, undefined! You have 10 unread messages.",
-    "favoriteFruit": "banana"
-  }
 ]
 ```
 ***
