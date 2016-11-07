@@ -1,11 +1,11 @@
 # Class Definition
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+The Security has one sole purpose, to manage the authentication and authenticate a requesting User. 
 
 ***
 # Method Overview
 | **Name** | **Description** |
 |:---------|:----------------|
-| **[authenticate_and_authorize](#authenticate_and_authorize)** | Lorem ipsum dolor sit amet, consectetur adipiscing elit. |
+| **[authenticate_and_authorize](#authenticate_and_authorize)** | Authentications and authorizes the requesting users token and permissions. |
 
 ***
 # Method Detail
@@ -20,9 +20,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 *role-table* - The CMS-specific table name for the Role table.    
 
 **Returns**  
-*return1* - blah blah blah  
-*return2* - blah blah blah  
-*return3* - blah blah blah  
+*user_info* - A result set of information about the requesting User.
   
 **Throws**  
 *invalidToken* - Token provided does not exist in Token table.  
@@ -31,20 +29,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue lig
 *tokenHasNoUser* - Token provided is not associated with any existing User.   
 *invalidUserAssociatedWithToken* - Token provided mismatches Users in Token and User table.  
 *userHasNoRole* - The User associated with the Token provided does not have a Role assigned.  
-*invalidRoleAssociatedWithUser* - The Role assigned to the User does not match a Role within the Role table.  
+*invalidRoleAssociatedWithUser* - The Role assigned to the User does not match a Role within the Role table.
 *roleHasNoPermissions* - The Role assigned to the User does not have any permissions assigned.   
 *notAuthorizedForRequest* - The Role assigned to the User does not have permission to perform the requested action.     
 
-
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
