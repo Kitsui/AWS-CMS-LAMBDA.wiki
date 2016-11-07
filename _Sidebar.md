@@ -1,5 +1,4 @@
 # **[Home](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Home)**  
-### **[Dashboard](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Dashboard)**
 ### **Lambda Function Reference**  
  [Controller](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-Controller)  
  [User](https://github.com/Kitsui/AWS-CMS-LAMBDA/wiki/Class:-User)  
