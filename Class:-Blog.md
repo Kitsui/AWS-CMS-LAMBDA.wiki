@@ -39,7 +39,7 @@ Retrieves a data set of information regarding the existing Blogs from the Blog t
 *Data* - A data set of information for existing Blogs.   
   
 **Throws**  
-*noBlogs* - There are no existing Blogs within the Blog table.
+*noBlogs* - There are no existing Blogs within the Blog table.  
 *Botocore Exception* - Refer to Botocore documentation.  
 
 ***
