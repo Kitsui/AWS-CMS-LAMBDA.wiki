@@ -1,5 +1,5 @@
 # Class Definition
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+The User Class provides functionality required to create, update, and remove Users within the AWS LAMBDA CMS. User.py also provides functionality for fetching data for specific Users, list data for all Users, and Role management associated with Users.
 
 ***
 # Method Overview
@@ -30,26 +30,15 @@ Logs an existing User into a session by creating and storing an active Token for
 
 **Returns**  
 *Message* - Successfully logged in  
-*Cookie* - Returns **Set-Cookie** header containing the active Token for the User. Cookie has a **24 hour lifetime** before expiring.
+*Cookie* - Returns **Set-Cookie** header containing the active Token for the User. Cookie has a **24 hour lifetime** before expiring.  
   
 **Throws**  
 *invalidEmail* - The email address provided does not exist.  
 *userHasNoRole* - The User does not have a Role assigned to themselves.  
 *userHasNoPassword* - The User does not have a password.  
 *invalidPassword* - The password provided does not match the password stored.
-*Botocore Exception* - To be completed
+*Botocore Exception* - Refer to Botocore documentation
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## logout
 Logs an existing User out of their current session by deleting their active Token in the Token table.
@@ -62,19 +51,8 @@ Logs an existing User out of their current session by deleting their active Toke
 *message* - Successfully logged out
   
 **Throws**  
-*Botocore Exception* - To be completed
+*Botocore Exception* - Refer to Botocore documentation
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## get_all_users
 Retrieves a data set of information regarding the existing Users from the User table.
@@ -88,19 +66,8 @@ Retrieves a data set of information regarding the existing Users from the User t
   
 **Throws**  
 *noUsers* - There are no existing Users within the User table.
-*Botocore Exception* - To be completed  
+*Botocore Exception* - Refer to Botocore documentation.
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## get_user
 Retrieves a data set of information for a specific User from the User table.
@@ -115,19 +82,8 @@ Retrieves a data set of information for a specific User from the User table.
   
 **Throws**  
 *InvalidEmail* - The email address provided does not match any existing User.  
-*Botocore Exception* - To be completed    
+*Botocore Exception* - Refer to Botocore documentation. 
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## put_user
 Inserts a User into the User table. The password provided goes through a **pbkdf2_sha256** hashing process of **10,000** rounds. This can be either inserting a **new** User, or **updating** an existing User.
@@ -144,19 +100,8 @@ Inserts a User into the User table. The password provided goes through a **pbkdf
 *Data* - A data set of information for the inserted User.  
   
 **Throws**  
-*Botocore Exception* - To be completed   
+*Botocore Exception* - Refer to Botocore documentation
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## delete_user
 Deletes an existing User from the User table.
@@ -169,19 +114,8 @@ Deletes an existing User from the User table.
 *Message* - Successfully deleted User.  
   
 **Throws**  
-*Botocore Exception* - To be completed   
+*Botocore Exception* - Refer to Botocore documentation
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## get_all_roles
 Retrieves a data set of information regarding the existing Roles from the Role table.
@@ -189,25 +123,14 @@ Retrieves a data set of information regarding the existing Roles from the Role t
 **Parameters**  
 *role-table* - The CMS-specific table name for the Role table. 
 
-**Returns**
+**Returns**  
 *Message* - Successfully retrieved Role data
 *Data* - A data set of information for existing Roles.   
   
 **Throws**  
 *noRoles* - There are no existing Roles within the Role table.  
-*Botocore Exception* - To be completed   
+*Botocore Exception* - Refer to Botocore documentation
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## get_role
 Retrieves a data set of information for a specific Role from the Role table.
@@ -222,19 +145,8 @@ Retrieves a data set of information for a specific Role from the Role table.
   
 **Throws**  
 *InvalidRoleName* - The role name provided does not match any existing Role.  
-*Botocore Exception* - To be completed 
+*Botocore Exception* - Refer to Botocore documentation
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## put_role
 Inserts a Role into the Role table. This can be either a **new** Role, or **updating** an existing Role.
@@ -251,17 +163,6 @@ Inserts a Role into the Role table. This can be either a **new** Role, or **upda
 **Throws**  
 *Botocore Exception* - To be completed   
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## delete_role
 Deletes an existing Role from the Role table.
@@ -274,17 +175,6 @@ Deletes an existing Role from the Role table.
 *Message* - Successfully deleted Role.  
   
 **Throws**  
-*Botocore Exception* - To be completed  
+*Botocore Exception* - Refer to Botocore documentation
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
