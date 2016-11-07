@@ -40,3 +40,31 @@ Takes a valid process request, and performs subroutine calls based on the reques
 **Throws**  
 *unsupportedRequest* - The request supplied is not supported by the CMS.    
 ***
+## supported_request
+Validates that the supplied request is infact supported by the CMS.
+
+**Parameters**  
+*request* - The request type to validate.
+
+**Returns**  
+*isSupported* - Returns true/false depending on if the request type is supported.
+
+***
+## remove_prefix
+Removes the Cookie header prefix from the received Cookie.
+
+**Parameters**  
+*Cookie* - The Cookie header to strip.
+
+**Returns**  
+*Cookie Value* - Returns the Cookie value which has had the header prefix removed.
+***
+## strip_dynamo_types
+Removes the DynamoDB data type prefixes from DynamoDB datasets.
+
+**Parameters**  
+*Response* - The DynamoDB dataset.
+
+**Returns**  
+*Response* - The provided DynamoDB dataset, with datatypes stripped from the data contents.
+***
