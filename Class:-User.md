@@ -36,7 +36,7 @@ Logs an existing User into a session by creating and storing an active Token for
 *invalidEmail* - The email address provided does not exist.  
 *userHasNoRole* - The User does not have a Role assigned to themselves.  
 *userHasNoPassword* - The User does not have a password.  
-*invalidPassword* - The password provided does not match the password stored.
+*invalidPassword* - The password provided does not match the password stored.  
 *Botocore Exception* - Refer to Botocore documentation
 
 ***
