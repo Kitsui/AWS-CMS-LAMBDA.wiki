@@ -1,5 +1,5 @@
 # Class Definition
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+The S3_Upload Class provides a pre-signed image upload URL for the CMS. This allows for secure, pre-approved image uploading on the CMS.
 
 ***
 # Method Overview
@@ -21,17 +21,5 @@ Requests and returns a pre-signed image uploading URL for uploading a single ima
 *Pre-signed URL* - The pre-signed URL for the image to be uploaded.
   
 **Throws**  
-*Botocore Exception* - To be completed
-
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
+*Botocore Exception* - Refer to Botocore documentation.
 ***
