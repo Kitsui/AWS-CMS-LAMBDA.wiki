@@ -24,7 +24,7 @@ Retrieves a data set of information for a specific Blog from the Blog table.
 *Data* - A data set of information for the specific Blog.   
   
 **Throws**  
-**InvalidBlogID* - The Blog ID provided does not match any existing Blog.  
+*InvalidBlogID* - The Blog ID provided does not match any existing Blog.  
 *Botocore Exception* - Refer to Botocore documentation.   
 
 ***
