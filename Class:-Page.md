@@ -1,5 +1,5 @@
 # Class Definition
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+The Page Class facilitates functionality required to manage Pages. This includes the fetching of specific Page data, a set of all Page data, inserting/updating a Page, and deleting an existing Page.
 
 ***
 # Method Overview
@@ -23,20 +23,9 @@ Retrieves a data set of information for a specific Page from the Page table.
 *Data* - A data set of information for the specific Page.   
   
 **Throws**  
-**InvalidPageName** - The Page name provided does not match any existing Page.  
-*Botocore Exception* - To be completed  
+*InvalidPageName* - The Page name provided does not match any existing Page.  
+*Botocore Exception* - Refer to Botocore documentation. 
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## get_all_pages
 Retrieves a data set of information regarding the existing Pages from the Page table.
@@ -49,20 +38,9 @@ Retrieves a data set of information regarding the existing Pages from the Page t
 *Data* - A data set of information for existing Pages.   
   
 **Throws**  
-*noPages* - There are no existing Pages within the Page table.
-*Botocore Exception* - To be completed 
+*noPages* - There are no existing Pages within the Page table.  
+*Botocore Exception* - Refer to Botocore documentation. 
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## put_page
 Inserts a Page into the Page table. This can be either inserting a **new** Page, or **updating** an existing Page.
@@ -80,19 +58,8 @@ Inserts a Page into the Page table. This can be either inserting a **new** Page,
 *Data* - A data set of information for the inserted Page.  
   
 **Throws**  
-*Botocore Exception* - To be completed   
+*Botocore Exception* - Refer to Botocore documentation.  
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## delete_page
 Deletes an existing Page from the Page table.
@@ -106,17 +73,6 @@ Deletes an existing Page from the Page table.
 *Message* - Successfully deleted Page.  
   
 **Throws**  
-*Botocore Exception* - To be completed 
+*Botocore Exception* - Refer to Botocore documentation.  
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
