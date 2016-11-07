@@ -1,5 +1,5 @@
 # Class Definition
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mollis congue ligula, at fringilla libero placerat a. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus libero sapien, luctus eu magna ut, laoreet malesuada lacus. Ut mollis nulla a tristique sodales. Praesent ultricies cursus convallis. Phasellus ac facilisis ex.
+The Blog Class facilitates functionality required to manage Blogs. This includes the fetching of specific Blog data, a set of all blog data, inserting/updating a blog, and deleting an existing blog.
 
 ***
 # Method Overview
@@ -25,19 +25,8 @@ Retrieves a data set of information for a specific Blog from the Blog table.
   
 **Throws**  
 **InvalidBlogID* - The Blog ID provided does not match any existing Blog.  
-*Botocore Exception* - To be completed  
+*Botocore Exception* - Refer to Botocore documentation.   
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## get_all_blogs
 Retrieves a data set of information regarding the existing Blogs from the Blog table.
@@ -51,19 +40,8 @@ Retrieves a data set of information regarding the existing Blogs from the Blog t
   
 **Throws**  
 *noBlogs* - There are no existing Blogs within the Blog table.
-*Botocore Exception* - To be completed 
+*Botocore Exception* - Refer to Botocore documentation.  
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## put_blog
 Inserts a Blog into the Blog table. This can be either inserting a **new** Blog, or **updating** an existing Blog.
@@ -82,19 +60,8 @@ Inserts a Blog into the Blog table. This can be either inserting a **new** Blog,
 *Data* - A data set of information for the inserted Blog.  
   
 **Throws**  
-*Botocore Exception* - To be completed   
+*Botocore Exception* - Refer to Botocore documentation.  
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
 ## delete_blog
 Deletes an existing Blog from the Blog table.
@@ -108,17 +75,6 @@ Deletes an existing Blog from the Blog table.
 *Message* - Successfully deleted Blog.  
   
 **Throws**  
-*Botocore Exception* - To be completed 
+*Botocore Exception* - Refer to Botocore documentation.  
 
-**Input JSON Sample**  
-```json
-[
-]
-```
-
-**Output JSON Sample**  
-```json
-[
-]
-```
 ***
